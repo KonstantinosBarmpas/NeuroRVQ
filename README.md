@@ -51,7 +51,7 @@ Biosignals such as electroencephalography (EEG), electrocardiography (ECG), and 
 ### Foundation Models
 | Model Version | Modality | Year (Version) | Trained Model <a href='https://huggingface.co/ntinosbarmpas/NeuroRVQ'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-orange'></a> |
 | :--- | :--- | :--- |:--- |
-| **NeuroRVQ-EEG-foundation-model-v1** | EEG | 2026 (v1.5) | NeuroRVQ_EEG_foundation_model_v1_5.pt |
+| **NeuroRVQ-EEG-foundation-model-v1.5** | EEG | 2026 (v1.5) | NeuroRVQ_EEG_foundation_model_v1_5.pt |
 | **NeuroRVQ-EMG-foundation-model-v1** | EMG | 2026 (v1.5) | NeuroRVQ_EMG_foundation_model_v1_5.pt |
 | **NeuroRVQ-EEG-foundation-model-v1** | EEG | 2025 (v1.0) | NeuroRVQ_EEG_foundation_model_v1.pt |
 
@@ -135,7 +135,7 @@ from inference.run.NeuroRVQ_EEG_FM_example import load_neurorqv_fm
 
 # Checkout the load_neurorqv_fm() function to see the correct model loading
 
-load_neurorqv_fm(verbose=True, model_path = './pretrained_models/foundation_models/NeuroRVQ_EEG_foundation_model_v1.pt')
+load_neurorqv_fm(verbose=True, model_path = './pretrained_models/foundation_models/NeuroRVQ_EEG_foundation_model_v1_5.pt')
 ```
 
 Load EMG tokenizer and see reconstruction results (downloads mini version of emg2pose). Example for EMG tokenizer:
@@ -156,7 +156,7 @@ from inference.run.NeuroRVQ_EMG_FM_example import load_neurorqv_fm
 
 # Checkout the load_neurorqv_fm() function to see the correct model loading
 
-load_neurorqv_fm(verbose=True, model_path = './pretrained_models/foundation_models/NeuroRVQ_EMG_foundation_model_v1.pt')
+load_neurorqv_fm(verbose=True, model_path = './pretrained_models/foundation_models/NeuroRVQ_EMG_foundation_model_v1_5.pt')
 ```
 
 Load ECG tokenizer and see reconstruction results (downloads and processes ptb-xl dataset). Example for ECG tokenizer:
