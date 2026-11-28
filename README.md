@@ -185,14 +185,11 @@ load_neurorqv_tokenizer(run_example=True, plot_results=True, verbose=True, model
 
 ## Citation
 ```
-@misc{neurorvq,
-      title={NeuroRVQ: Multi-Scale Biosignal Tokenization for Generative Foundation Models},
-      author={Konstantinos Barmpas and Na Lee and Dimitrios Chalatsis and William Raftery and Yannis Panagakis and Dimitrios A. Adamos and Nikolaos Laskaris and Alexandros Koliousis and Dario Farina and Stefanos Zafeiriou},
-      year={2026},
-      eprint={2510.13068},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2510.13068},
+@inproceedings{barmpas2026neurorvq,
+  title     = {Neuro{RVQ}: Multi-Scale Biosignal Tokenization for Generative Foundation Models},
+  author    = {Konstantinos Barmpas and Na Lee and Dimitrios Halatsis and William Raftery and Yannis Panagakis and Dimitrios Adamos and Nikolaos Laskaris and Alexandros Koliousis and Dario Farina and Stefanos Zafeiriou},
+  booktitle = {The Fortieth Annual Conference on Neural Information Processing Systems},
+  year      = {2026}
 }
 ```
 
