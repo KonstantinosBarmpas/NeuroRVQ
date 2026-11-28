@@ -4,12 +4,7 @@
 
 # <img src="images/neurorvq.svg" height="28" alt="NeuroRVQ" align="absmiddle">: Multi-Scale Biosignal Tokenization for Generative Foundation Models
 
-<a href='https://neurips.cc/virtual/2026/poster/XXXXX'><img src='https://img.shields.io/badge/NeurIPS-2026-blue'></a>
-<a href='https://arxiv.org/abs/2510.13068v4'><img src='https://img.shields.io/badge/Paper-arXiv-red'></a>
-<a href='https://huggingface.co/ntinosbarmpas/NeuroRVQ'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-orange'></a>
-
 [Konstantinos Barmpas](https://www.barmpas.com)<sup>1,2</sup> &emsp; [Na Lee](https://www.linkedin.com/in/na-lee-57777387/)<sup>1,2</sup> &emsp; [Dimitrios Chalatsis](http://dhalatsis.github.io)<sup>1</sup> &emsp; [William Raftery](https://www.linkedin.com/in/will-raf/)<sup>1</sup> &emsp;
-
 
 [Yannis Panagakis](http://users.uoa.gr/~yannisp/)<sup>2,3,4</sup> &emsp; [Dimitrios Adamos](https://profiles.imperial.ac.uk/d.adamos)<sup>1,2</sup> &emsp; [Nikolaos Laskaris](https://people.auth.gr/laskaris/?lang=en)<sup>2,5</sup>  &emsp; 
 
@@ -23,9 +18,16 @@
 <sup>5</sup>Aristotle University of Thessaloniki, Greece <br>
 <sup>6</sup>Northeastern University London, United Kingdom 
 
+<a href='https://neurips.cc/virtual/2026/loc/sydney/poster/149661'><img src='https://img.shields.io/badge/NeurIPS-2026-blue'></a>
+<a href='https://arxiv.org/abs/2510.13068v5'><img src='https://img.shields.io/badge/Paper-arXiv-red'></a>
+<a href='https://neurorvq.github.io'><img src='https://img.shields.io/badge/Project-Page-blue'></a>
+<a href='https://huggingface.co/ntinosbarmpas/NeuroRVQ'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-orange'></a>
+
 This is the official implementation of **NeuroRVQ**, a foundation model for biosignals powered by a state-of-the-art biosignal tokenizer. 
 
 Visit the official website for more information: https://neurorvq.github.io
+
+<font color="blue"><strong>NeurIPS 2026</strong></font> 
 
 </div>
 
