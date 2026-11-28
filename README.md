@@ -112,6 +112,9 @@ pip install -r requirements.txt
 ## Download Models
 The models and the sample biosignal for reconstruction demos can be downloaded manually from [HuggingFace](https://huggingface.co/ntinosbarmpas/NeuroRVQ) 
 
+## Setup and Preprocessing
+Refer to the `preprocessing` and `inference/modules` folders for detailed examples on the setup steps.
+
 ## Model Loading / Usage
 
 Load EEG tokenizer and see reconstruction results. Example for EEG tokenizer:
