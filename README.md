@@ -39,15 +39,21 @@ Biosignals such as electroencephalography (EEG), electrocardiography (ECG), and 
 
 ## Model and Modalities
 
-| Model Version | Modality | Trained Models <a href='https://huggingface.co/ntinosbarmpas/NeuroRVQ'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-orange'></a> | 
+### Tokenizers
+
+| Model Version | Modality | Trained Model <a href='https://huggingface.co/ntinosbarmpas/NeuroRVQ'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-orange'></a> | 
 | :--- | :--- | :--- |
 | **NeuroRVQ-EEG-tokenizer-v1** | EEG | NeuroRVQ_EEG_tokenizer_v1.pt |
 | **NeuroRVQ-EMG-tokenizer-v1** | EMG | NeuroRVQ_EMG_tokenizer_v1.pt |
 | **NeuroRVQ-ECG-tokenizer-v1** | ECG | NeuroRVQ_ECG_tokenizer_v1.pt |
 | **NeuroRVQ-PPG-tokenizer-v1** | PPG | NeuroRVQ_PPG_tokenizer_v1.pt |
-| **NeuroRVQ-EEG-foundation-model-v1** | EEG | NeuroRVQ_EEG_foundation_model_v1.pt |
-| **NeuroRVQ-EMG-foundation-model-v1** | EMG | NeuroRVQ_EMG_foundation_model_v1.pt |
 
+### Foundation Models
+| Model Version | Modality | Year (Version) | Trained Model <a href='https://huggingface.co/ntinosbarmpas/NeuroRVQ'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-orange'></a> |
+| :--- | :--- | :--- |
+| **NeuroRVQ-EEG-foundation-model-v1** | EEG | 2026 (v1.5) | NeuroRVQ_EEG_foundation_model_v1_5.pt |
+| **NeuroRVQ-EMG-foundation-model-v1** | EMG | 2026 (v1.5) | NeuroRVQ_EMG_foundation_model_v1_5.pt |
+| **NeuroRVQ-EEG-foundation-model-v1** | EEG | 2025 (v1.0) | NeuroRVQ_EEG_foundation_model_v1.pt |
 
 ## Tokenization / Reconstruction Capabilities
 
