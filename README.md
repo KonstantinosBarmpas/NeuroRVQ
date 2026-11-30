@@ -18,8 +18,8 @@
 <sup>5</sup>Aristotle University of Thessaloniki, Greece <br>
 <sup>6</sup>Northeastern University London, United Kingdom 
 
-<a href='https://neurips.cc/virtual/2026/loc/sydney/poster/149661'><img src='https://img.shields.io/badge/NeurIPS-2026-blue'></a>
-<a href='https://arxiv.org/abs/2510.13068v5'><img src='https://img.shields.io/badge/Paper-arXiv-red'></a>
+<a href='https://neurips.cc/virtual/2026/loc/sydney/poster/149661'><img src='https://img.shields.io/badge/NeurIPS2026-Paper-blue'></a>
+<a href='https://arxiv.org/abs/2510.13068v5'><img src='https://img.shields.io/badge/arXiv-arXiv-red'></a>
 <a href='https://neurorvq.github.io'><img src='https://img.shields.io/badge/Project-Page-blue'></a>
 <a href='https://huggingface.co/ntinosbarmpas/NeuroRVQ'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-orange'></a>
 
